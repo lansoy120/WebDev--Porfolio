@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f7f7f5;
+      color: #222;
+      padding: 40px 60px 60px;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #1e3a1e;
+      margin-bottom: 28px;
+      letter-spacing: 0.02em;
+    }
+
+   
+    .story-section {
+      display: flex;
+      gap: 40px;
+      align-items: flex-start;
+      margin-bottom: 50px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+      padding: 32px 36px;
+    }
+
+    .owner-img {
+      width: 200px;
+      height: 230px;
+      object-fit: cover;
+      object-position: top;
+      border-radius: 8px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    }
+
+    .story-text h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #1e3a1e;
+      margin-bottom: 4px;
+    }
+
+    .story-text .role {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #c0392b;
+      margin-bottom: 16px;
+    }
+
+    .story-text p {
+      font-size: 0.92rem;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 12px;
+    }
+
+    .story-text p strong { color: #1e3a1e; }
+    .story-text p em { color: #c0392b; font-style: italic; }
+
+    
+    .contact-section {
+      display: flex;
+      gap: 28px;
+      align-items: flex-start;
+    }
+
+    .map-wrap {
+      flex: 1.1;
+      min-width: 0;
+    }
+
+    .map-wrap h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1e3a1e;
+      margin-bottom: 12px;
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .map-address {
+      font-size: 0.82rem;
+      color: #777;
+      margin-top: 8px;
+    }
+
+   
+    .form-wrap {
+      flex: 1;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+      padding: 28px 30px;
+    }
+
+    .form-wrap h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1e3a1e;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #444;
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 13px;
+      border: 1.5px solid #ddd;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      color: #333;
+      background: #fafafa;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: #1e4d2b;
+      outline: none;
+      background: #fff;
+    }
+
+    .form-group textarea {
+      height: 90px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: #1e4d2b;
+      color: #fff;
+      border: none;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-top: 4px;
+    }
+
+    .submit-btn:hover {
+      background: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 class="section-title">About ApolSon Garage</h2>
+
+  <div class="story-section">
+    <img class="owner-img"
+      src="pics.jpg"
+      alt="Lance Victor S. Deiparine – Founder"/>
+    <div class="story-text">
+      <h3>Lance Victor S. Deiparine</h3>
+      <p class="role">Founder &amp; Head of ApolSon</p>
+      <p><strong>ApolSon Garage</strong> was founded by motorcycle enthusiasts who believe every rider deserves reliable and high-performance parts. Our shop provides durable motorcycle components designed for both daily riders and performance enthusiasts.</p>
+    </div>
+  </div>
+
+  <div class="contact-section">
+
+    <div class="map-wrap">
+      <h3>📍 Find Us at CIT-U</h3>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.3487963059257!2d123.89137857587647!3d10.293556789743506!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a999257c90651b%3A0xfbf3e5c65d1ec7b5!2sCebuano%20Institute%20of%20Technology%20-%20University!5e0!3m2!1sen!2sph!4v1710000000000!5m2!1sen!2sph"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Mang Inasar Location – CIT-U, Cebu">
+      </iframe>
+      <p class="map-address">N. Bacalso Ave, Cebu City, 6000 Cebu, Philippines</p>
+    </div>
+
+    <div class="form-wrap">
+      <h3>📬 Inquiries &amp; Catering</h3>
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required/>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required/>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us about your inquiry or catering needs..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Inquiry</button>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>

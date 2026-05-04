@@ -1,0 +1,71 @@
+body {
+    background-color: #c5c6d0; /* Light grayish-blue background */
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#pad {
+    width: 90%;
+    max-width: 1000px;
+}
+
+/* Base style for all rounded containers */
+.container {
+    background-color: #b191bc; /* The purple color from your screenshot */
+    border: 2px solid #333;
+    border-radius: 50px; /* Highly rounded corners */
+    box-shadow: 10px 10px 5px #777; /* Large drop shadow */
+    margin-bottom: 25px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Header Specifics */
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+/* Navbar Specifics */
+.navbar {
+    padding: 15px;
+}
+
+.navbutt {
+    text-decoration: none;
+    color: blue;
+    font-size: 1.2rem;
+    margin: 0 15px;
+}
+
+.navbutt:hover {
+    text-decoration: underline;
+}
+
+/* Main Content Specifics */
+.main {
+    padding: 40px;
+    text-align: center;
+}
+
+.main h2 {
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+.content-spacer {
+    height: 150px; /* Gap in the middle of the purple box */
+}
+
+.main p, .main h5 {
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+/* Footer Specifics */
+.footer {
+    padding: 15px;
+}
